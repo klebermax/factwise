@@ -1,0 +1,6 @@
+{
+  "name": "FactWise: AI Video Fact-Checker",
+  "description": "Analyze YouTube videos, extract factual claims, and verify them using real-time web search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
